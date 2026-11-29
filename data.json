@@ -498,6 +498,18 @@
     ],
     "film::2026": [
       {
+        "id": "film-1795937774310",
+        "title": "时间",
+        "rating": 0,
+        "status": "待看",
+        "category": "",
+        "date": "2026-11-29",
+        "review": "",
+        "cover": "",
+        "coverPos": "50% 50%",
+        "coverZoom": 1
+      },
+      {
         "id": "film-1791995537945",
         "title": "诺曼底72小时",
         "rating": 0,
