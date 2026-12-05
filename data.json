@@ -498,6 +498,18 @@
     ],
     "film::2026": [
       {
+        "id": "film-1796445305329",
+        "title": "时间里的爱人",
+        "rating": 6.5,
+        "status": "看了",
+        "category": "电影",
+        "date": "2026-11-28",
+        "review": "",
+        "cover": "",
+        "coverPos": "50% 50%",
+        "coverZoom": 1
+      },
+      {
         "id": "film-1791995537945",
         "title": "诺曼底72小时",
         "rating": 0,
