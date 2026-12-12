@@ -1109,11 +1109,11 @@
         "rating": 10,
         "status": "看了",
         "category": "番剧",
-        "date": "2026-09-04",
+        "date": "2026-12-12",
         "review": "",
-        "cover": "",
+        "cover": "https://raw.githubusercontent.com/MCLAL-mame/mclal-record/main/images/cover-1797063762282-8305.jpg",
         "coverPos": "50% 50%",
-        "coverZoom": 1
+        "coverZoom": 0.82
       },
       {
         "id": "film-1788537872310",
